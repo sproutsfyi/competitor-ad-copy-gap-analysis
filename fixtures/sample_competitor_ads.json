@@ -1,0 +1,8 @@
+[
+  {"brand": "HabitFlow", "platform": "meta", "active_days": 68, "ad_format": "ugc", "copy_text": "Unpopular opinion: willpower is a lie. Here is the dopamine-loop mechanism that actually makes habits stick without motivation."},
+  {"brand": "HabitFlow", "platform": "tiktok", "active_days": 54, "ad_format": "video", "copy_text": "Unlike traditional streak apps that punish you when you miss one day, HabitFlow uses adaptive recovery."},
+  {"brand": "RoutineAI", "platform": "meta", "active_days": 75, "ad_format": "ugc", "copy_text": "3 years ago I was burnt out and disorganized. I built RoutineAI after clinical behavioral data showed why standard checklists fail."},
+  {"brand": "RoutineAI", "platform": "tiktok", "active_days": 49, "ad_format": "video", "copy_text": "Stop using cluttered to-do lists. Switch from Notion templates to our 60-second AI daily protocol."},
+  {"brand": "FocusPulse", "platform": "meta", "active_days": 61, "ad_format": "static", "copy_text": "Why I quit every productivity app until I discovered the biological ultradian rhythm method."},
+  {"brand": "FocusPulse", "platform": "meta", "active_days": 44, "ad_format": "ugc", "copy_text": "Backed by behavioral science data: how top 1% founders structure their first 90 minutes."}
+]
