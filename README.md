@@ -19,7 +19,7 @@ pip install httpx beautifulsoup4
 
 ### 3. Connect Sprouts MCP Server (Skip if Already Connected)
 ```bash
-claude mcp add --transport http creative-decay https://sprouts.fyi/mcp --header "Authorization: Bearer sk_live_YOUR_KEY"
+claude mcp add --transport http sprouts https://sprouts.fyi/mcp --header "Authorization: Bearer sk_live_YOUR_KEY"
 ```
 
 ## 30-Second Test
