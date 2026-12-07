@@ -9,17 +9,17 @@ Discover which psychological hooks, objection-handling mechanisms, and creative 
 ## 3-Minute Quickstart
 
 ### 1. Get Your Free Sprouts API Key
-Sign in with GitHub at **https://sprouts.fyi** and copy your `sk_live_...` key. *(Already using another Sprouts skill? Your existing key works automatically—up to 2 skills are free forever!)*
+Sign in with GitHub at **https://sprouts.fyi/auth/github** and copy your `sk_live_...` key. *(Already using another Sprouts skill? Your existing key works automatically—up to 2 skills are free forever!)*
 
 ### 2. Install the Skill
 ```bash
-git clone https://github.com ~/.claude/skills/competitor-ad-copy-gap-analysis
+git clone https://github.com/sproutsfyi/competitor-ad-copy-gap-analysis.git/sproutsfyi/competitor-ad-copy-gap-analysis.git ~/.claude/skills/competitor-ad-copy-gap-analysis
 pip install httpx beautifulsoup4
 ```
 
 ### 3. Connect Sprouts MCP Server (Skip if Already Connected)
 ```bash
-claude mcp add --transport http creative-decay https://sprouts.fyi --header "Authorization: Bearer sk_live_YOUR_KEY"
+claude mcp add --transport http creative-decay https://sprouts.fyi/mcp --header "Authorization: Bearer sk_live_YOUR_KEY"
 ```
 
 ## 30-Second Test
