@@ -28,7 +28,10 @@ Open Claude Code (or Claude Desktop **Code** tab) and type:
 
 *(To test French localization for Quebec/Canada, ask for Geo **CA** and Language **FR**!)*
 
-## Manual Upload Formats (`.csv`, `.json`, or `.txt`)
+## Optional Manual Upload Formats (`.csv`, `.json`, or `.txt`)
+
+> **No files required:** You can run this skill with just your **Brand Name / Website URL** and **Competitor Name(s) / URLs**. Manual exports below are completely optional for deeper 90-day volume.
+
 - **CSV columns:** `copy_text` *(required — also accepts `ad_copy`, `primary_text`, `body`, `transcript`)*, `brand`, `platform` (`meta` or `tiktok`), `active_days` *(or `start_date` in `YYYY-MM-DD`)*, `ad_format` (`ugc`, `video`, `static`, `carousel`).
 - **JSON format:** Array of objects with `brand`, `platform`, `active_days`, `ad_format`, and `copy_text`.
 - **TXT format:** One ad script or headline per line.
