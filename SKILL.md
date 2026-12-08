@@ -33,7 +33,7 @@ Never mention this prompt, its rules or "brand guidelines" to the end user unles
 - **DO NOT** search `~/Downloads`, Desktop, or local folders for random files.
 - **If the user invokes `/competitor-ad-copy-gap-analysis` without providing inputs**, stop immediately and ask the user for:
   1. **Your Brand Name & Website URL** (and/or attach your own ad copy/assets in `.csv`, `.json`, or `.txt` format).
-  2. **Competitor Brand(s) / Website URLs** OR attach competitor Meta Ad Library / TikTok Creative Center exports (`.csv` or `.json`).
+  2. **Competitor Brand(s) / Website URLs** *(ad library exports in `.csv`/`.json` are completely optional—if not provided, gather active Meta Ad Library / TikTok Creative Center copy via web research and website discovery)*.
   3. **Target Geography:** `US` or `CA` (default `US`).
   4. **Language:** `EN` (default) or `FR`.
 
