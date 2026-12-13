@@ -1,0 +1,153 @@
+# Competitor Ad Copy Gap Analysis documentation
+
+
+> Free Claude skill that compares your Meta and TikTok ad copy with competitors' over 90 days in the US and Canada, in English or French, ranks the hook and objection gaps, and writes 5 test briefs.
+
+Competitor Ad Copy Gap Analysis is a free Claude Code skill from Sprouts Ventures. It compares 90 days of your Meta and TikTok ad copy with your competitors' for the US or Canada, in English or French. It shows which hook angles and buyer objections competitors keep paying for that your ads skip, ranks each gap by evidence, and writes 5 ready-to-shoot creative briefs.
+
+- Product page: https://sprouts.fyi/competitor-ad-copy-gap-analysis
+- Documentation: https://sproutsfyi.github.io/competitor-ad-copy-gap-analysis/
+- Source: https://github.com/sproutsfyi/competitor-ad-copy-gap-analysis
+- Free API key: https://sprouts.fyi/auth/github
+- Version: 2.0.0 · MIT license · updated 2026-12-13
+
+## At a glance
+
+- **Price:** Free. One free API key from GitHub sign-in covers this skill and the Creative Fatigue Decay Forecaster.
+- **Runs in:** Claude Code (terminal, desktop app Code tab, VS Code and JetBrains).
+- **You provide:** Your brand name and website, competitor names or websites, market (US or CA) and language (EN or FR). Ad exports are optional.
+- **You get:** Share of voice by hook angle, ranked hook and objection gaps, format blindspots and 5 creative briefs.
+- **Privacy:** Brand and competitor names are hashed on your machine; URLs are checked before any request.
+- **Needs:** Python 3 with httpx and beautifulsoup4.
+
+## What it does
+
+- 90-day share of voice across 11 hook angles, your brand against competitors
+- Gaps across 6 buyer objections, from price to 'tried it before'
+- Each gap typed as parity gap, table stakes, whitespace or over-indexed, with an opportunity score from 0 to 100 and an evidence grade
+- Format blindspots by platform and format
+- 5 ready-to-shoot creative briefs with hook, body, visual direction, CTA and a test design
+- US or Canada, English or Quebec French; brand and competitor names hashed on your computer
+
+## The four gap types
+
+| Name | What it means | What to do |
+|---|---|---|
+| Parity gap | Competitors have proven an angle by running it for weeks; you do not run it. | Test it against your current control. |
+| Table stakes missing | Most competitors run it; you do not. | Close this first. Buyers expect it in the category. |
+| Whitespace | Nobody in the set runs it. | A hypothesis, not proven demand. Score is capped at 40. |
+| Over-indexed | You lean on an angle the market does not. | Check it is earning its spend before adding more. |
+
+## Screenshots (real output on sample data)
+
+![Share of voice chart by Sprouts Ventures across 11 hook angles, competitors against the sample brand, for US English ads. Mechanism or curiosity: competitors 62%, brand 34%, table stakes missing, opportunity 34.9. Authority or science: 28% against 15%, parity gap, 17.0. Offer or price: competitors 12%, brand 44%, over-indexed. Urgency or scarcity: 0% and 0%, whitespace, 14.0.](https://sproutsfyi.github.io/competitor-ad-copy-gap-analysis/assets/competitor-gap-share-of-voice.png)
+
+*Share of voice by hook angle from a real run on the repository's sample ads. Blue is competitors, rust is your brand.*
+
+![Ranked gap tables. Hook angles: Mechanism or curiosity 34.9, Authority or science 17.0, Urgency or scarcity 14.0, Comparison 11.2, Problem agitation 8.5, Founder story 8.4, Contrarian 8.2. Objections: Past failure or tried it before 22.2, Skepticism or trust 17.0.](https://sproutsfyi.github.io/competitor-ad-copy-gap-analysis/assets/competitor-gap-ranked-gaps.png)
+
+*Hook-angle and objection gaps ranked by opportunity score, with how many competitors use each one.*
+
+![Creative brief 1 of 5 targeting the Mechanism or curiosity angle for a Meta UGC ad: hook, three-step body structure, handheld 9:16 visual direction, Learn more CTA, evidence from 4 competitor concepts running a median 64.5 days, and a test design with hook rate as the primary metric.](https://sproutsfyi.github.io/competitor-ad-copy-gap-analysis/assets/competitor-gap-creative-brief.png)
+
+*One of the five briefs: hook, body, visuals and CTA, the evidence behind it and how to test it.*
+
+![Terminal output of the local ingest script: 4 brand ads and 6 competitor ads ready, and one competitor ad as the server receives it, with the advertiser replaced by the one-way code competitor_44a4873fec.](https://sproutsfyi.github.io/competitor-ad-copy-gap-analysis/assets/competitor-gap-local-sanitizer.png)
+
+*Step 1 runs on your computer. Brand and competitor names become one-way codes before analysis.*
+
+## Install in 3 minutes
+
+1. **Get a free API key.** Sign in with GitHub at sprouts.fyi/auth/github and copy your sk_live key. If you already use the Creative Fatigue Decay Forecaster, the same key works.
+2. **Install the skill.** Clone the skill into your Claude Code skills folder and install the two Python libraries it uses.
+
+   ```
+   git clone https://github.com/sproutsfyi/competitor-ad-copy-gap-analysis.git ~/.claude/skills/competitor-ad-copy-gap-analysis
+   pip install httpx beautifulsoup4
+   ```
+3. **Connect Claude Code to Sprouts.** Skip this if you already connected Sprouts for another skill.
+
+   ```
+   claude mcp add --transport http sprouts https://sprouts.fyi/mcp --header "Authorization: Bearer sk_live_YOUR_KEY"
+   ```
+4. **Run it.** Open Claude Code and run the bundled sample, or name your own brand and competitors.
+
+   ```
+   Run /competitor-ad-copy-gap-analysis using fixtures/sample_brand_ads.csv and fixtures/sample_competitor_ads.json for Geo US and Language EN.
+   ```
+
+## Inputs and optional upload formats
+
+No files are required: your brand name and website plus competitor names or websites are enough, and Claude gathers public ad copy. Exports from the Meta Ad Library or TikTok Creative Center give a deeper 90-day read.
+
+| Column | Also accepted | Used for |
+|---|---|---|
+| `copy_text` | ad_copy, primary_text, body, transcript | Required in CSV and JSON. The ad's words. |
+| `brand` | - | Advertiser. Hashed on your computer. |
+| `platform` | - | meta or tiktok |
+| `active_days` | start_date (YYYY-MM-DD) | How long the ad has run. Longevity is evidence of investment. |
+| `ad_format` | - | ugc, video, static or carousel |
+| `.txt files` | - | One ad script or headline per line |
+
+## Troubleshooting
+
+| You see | Fix |
+|---|---|
+| `REJECTED: CSV ... missing ad copy column` | Name the ad text column copy_text, or one of ad_copy, primary_text, body, transcript. |
+| `REJECTED: Prompt-injection marker detected inside ad text` | A row holds hidden instructions. Remove that row or its control text. |
+| `REJECTED: Spreadsheet formula injection detected` | A cell starts with =, +, - or @. Remove the prefix. |
+| `REJECTED: Blocked local or internal hostname` | Only public websites are fetched. Use the brand's public URL. |
+| `REJECTED: Could not fetch '...'` | The website blocked the request. Export ads from the Meta Ad Library or TikTok Creative Center and pass them with --competitor-files. |
+| `REJECTED: Missing dependencies` | Run pip install httpx beautifulsoup4. |
+| `Every gap is marked directional` | Fewer than 20 competitor concepts. Add more competitors or a longer export. |
+| `401 unauthorized` | Get a new key at sprouts.fyi/auth/github, run claude mcp remove sprouts, then claude mcp add again. |
+| `429 rate_limited` | More than 20 requests in a minute. Wait one minute. |
+| `Claude does not use the skill` | The file must be at ~/.claude/skills/competitor-ad-copy-gap-analysis/SKILL.md. Restart Claude Code. |
+
+## FAQ
+
+### What is an ad copy gap analysis?
+
+It compares the messages in your ads with the messages in your competitors' ads to find what they say that you do not. This skill does it by hook angle, buyer objection and ad format, weighted by how long each ad has kept running.
+
+### Which platforms, countries and languages does it cover?
+
+Meta (Facebook and Instagram) and TikTok ads, in the United States or Canada, in English or French, including Quebec French.
+
+### Do I need to upload ad exports?
+
+No. Your brand name and website and your competitors' names or websites are enough. CSV, JSON or TXT exports are optional and give a deeper 90-day read.
+
+### Which hook angles does it measure?
+
+Eleven: problem agitation, contrarian or pattern interrupt, social proof, authority or science, founder or origin story, comparison, offer or price, outcome or transformation, mechanism or curiosity, urgency or scarcity, and identity call-out.
+
+### Which buyer objections does it check?
+
+Six: price or value, skepticism or trust, time or effort, risk or commitment, switching or complexity, and past failure ('I tried it before').
+
+### How is the opportunity score calculated?
+
+It multiplies demand, how absent your brand is, how many competitors use the angle, how many of their ads have scaled, and how confident the sample is, on a 0 to 100 scale. Whitespace that nobody runs is capped at 40 because it is untested.
+
+### Why does it use ad longevity instead of spend or ROAS?
+
+Competitor spend and ROAS are private. An ad that keeps running for weeks is public evidence that the advertiser keeps paying for it. Longevity is compared within each advertiser, and ads under 21 days old are treated as still in test.
+
+### Are brand and competitor names sent to the server?
+
+No. The local script replaces brand and competitor names with one-way codes, checks every website address before any request, and blocks hidden instructions inside ad text.
+
+### Is Competitor Ad Copy Gap Analysis free?
+
+Yes. Sign in with GitHub at sprouts.fyi/auth/github to get a free API key. The same key also works for the Creative Fatigue Decay Forecaster.
+
+### Can it predict competitor ROAS or revenue?
+
+No. It reads public and exported ad copy and how long ads run. It does not estimate private spend, revenue or ROAS.
+
+## More from Sprouts Ventures
+
+- [Creative Fatigue Decay Forecaster](https://sprouts.fyi/creative-fatigue-decay-forecaster): Which Meta ads are wearing out, why, and how many days each one has left.
+- [Unslop: Growth Marketing](https://sprouts.fyi/unslop): Finds and fixes AI slop in ads, landing pages, email, push and dashboards.
+- [KernRead](https://sprouts.fyi/kernread): A free, private Chrome extension for bionic-style reading, with a reading ruler and reader mode.

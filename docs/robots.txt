@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sproutsfyi.github.io/competitor-ad-copy-gap-analysis/sitemap.xml

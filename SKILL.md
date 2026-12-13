@@ -66,7 +66,7 @@ python3 ~/.claude/skills/competitor-ad-copy-gap-analysis/scripts/ingest_and_sani
 2. **Guided Error Recovery:** If exit code != 0, display the exact `REJECTED:` message and walk the user step-by-step through fixing their CSV/JSON column headers (`copy_text`, `brand`, `platform`, `active_days`) or uploading a manual export if a website blocked scraping.
 3. **Remote Gap Modeling:** Pass the JSON contents of `/tmp/gap_payload.json` to the `analyze_competitor_ad_gaps` MCP tool.
 4. **Strategic Output (in requested `EN` or `FR` language):**
-   - **90-Day Messaging Share-of-Voice Table** (Your Brand vs. Competitors across 8 psychological angles, weighted by ad longevity)
+   - **90-Day Messaging Share-of-Voice Table** (Your Brand vs. Competitors across 11 hook angles, weighted by ad longevity)
    - **Top Blue Ocean Gaps** (ranked by Opportunity Score 0–100)
    - **Objection-Handling & Format Blindspots**
    - **5 Ready-to-Shoot Creative Briefs** (Hook, Body Structure, Visual Direction, and CTA)
