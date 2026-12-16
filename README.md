@@ -2,9 +2,9 @@
 
 Discover which psychological hooks, objection-handling mechanisms, and creative formats your competitors have been scaling on **Meta & TikTok over the last 90 days**—and spot the exact **Blue Ocean messaging gaps** your brand is missing across **US & Canada (`EN` & `FR`)**.
 
-**[Product page](https://sprouts.fyi/competitor-ad-copy-gap-analysis)** · **[Documentation](https://sproutsfyi.github.io/competitor-ad-copy-gap-analysis/)** · **[Free API key](https://sprouts.fyi/auth/github)** · Sister skill: [Creative Fatigue Decay Forecaster](https://sprouts.fyi/creative-fatigue-decay-forecaster) · More from [Sprouts Ventures](https://sprouts.fyi/)
+**[Product page](https://sprouts.fyi/competitor-ad-copy-gap-analysis)** · **[Documentation](https://sproutsfyi.github.io/competitor-ad-copy-gap-analysis/)** · **[Free API key](https://sprouts.fyi/auth/github)** · Sister skill: [Creative Fatigue Decay Forecaster](https://sprouts.fyi/creative-fatigue-decay-forecaster) · More from [Sprouts](https://sprouts.fyi/)
 
-![Share of voice chart by Sprouts Ventures across 11 hook angles, competitors against the sample brand, for US English ads. Mechanism or curiosity: competitors 62%, brand 34%, table stakes missing, opportunity 34.9. Authority or science: 28% against 15%, parity gap, 17.0. Offer or price: competitors 12%, brand 44%, over-indexed. Urgency or scarcity: 0% and 0%, whitespace, 14.0.](docs/assets/competitor-gap-share-of-voice.png)
+![Share of voice chart by Sprouts across 11 hook angles, competitors against the sample brand, for US English ads. Mechanism or curiosity: competitors 62%, brand 34%, table stakes missing, opportunity 34.9. Authority or science: 28% against 15%, parity gap, 17.0. Offer or price: competitors 12%, brand 44%, over-indexed. Urgency or scarcity: 0% and 0%, whitespace, 14.0.](docs/assets/competitor-gap-share-of-voice.png)
 
 *Real output from the bundled sample ads (`fixtures/`). Sample data, illustrative only.*
 
