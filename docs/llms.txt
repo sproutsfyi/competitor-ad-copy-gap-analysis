@@ -3,7 +3,7 @@
 
 > Free Claude skill that compares your Meta and TikTok ad copy with competitors' over 90 days in the US and Canada, in English or French, ranks the hook and objection gaps, and writes 5 test briefs.
 
-Competitor Ad Copy Gap Analysis is a free Claude Code skill from Sprouts Ventures. It compares 90 days of your Meta and TikTok ad copy with your competitors' for the US or Canada, in English or French. It shows which hook angles and buyer objections competitors keep paying for that your ads skip, ranks each gap by evidence, and writes 5 ready-to-shoot creative briefs.
+Competitor Ad Copy Gap Analysis is a free Claude Code skill from Sprouts. It compares 90 days of your Meta and TikTok ad copy with your competitors' for the US or Canada, in English or French. It shows which hook angles and buyer objections competitors keep paying for that your ads skip, ranks each gap by evidence, and writes 5 ready-to-shoot creative briefs.
 
 - Product page: https://sprouts.fyi/competitor-ad-copy-gap-analysis
 - Documentation: https://sproutsfyi.github.io/competitor-ad-copy-gap-analysis/
@@ -40,7 +40,7 @@ Competitor Ad Copy Gap Analysis is a free Claude Code skill from Sprouts Venture
 
 ## Screenshots (real output on sample data)
 
-![Share of voice chart by Sprouts Ventures across 11 hook angles, competitors against the sample brand, for US English ads. Mechanism or curiosity: competitors 62%, brand 34%, table stakes missing, opportunity 34.9. Authority or science: 28% against 15%, parity gap, 17.0. Offer or price: competitors 12%, brand 44%, over-indexed. Urgency or scarcity: 0% and 0%, whitespace, 14.0.](https://sproutsfyi.github.io/competitor-ad-copy-gap-analysis/assets/competitor-gap-share-of-voice.png)
+![Share of voice chart by Sprouts across 11 hook angles, competitors against the sample brand, for US English ads. Mechanism or curiosity: competitors 62%, brand 34%, table stakes missing, opportunity 34.9. Authority or science: 28% against 15%, parity gap, 17.0. Offer or price: competitors 12%, brand 44%, over-indexed. Urgency or scarcity: 0% and 0%, whitespace, 14.0.](https://sproutsfyi.github.io/competitor-ad-copy-gap-analysis/assets/competitor-gap-share-of-voice.png)
 
 *Share of voice by hook angle from a real run on the repository's sample ads. Blue is competitors, rust is your brand.*
 
@@ -146,7 +146,7 @@ Yes. Sign in with GitHub at sprouts.fyi/auth/github to get a free API key. The s
 
 No. It reads public and exported ad copy and how long ads run. It does not estimate private spend, revenue or ROAS.
 
-## More from Sprouts Ventures
+## More from Sprouts
 
 - [Creative Fatigue Decay Forecaster](https://sprouts.fyi/creative-fatigue-decay-forecaster): Which Meta ads are wearing out, why, and how many days each one has left.
 - [Unslop: Growth Marketing](https://sprouts.fyi/unslop): Finds and fixes AI slop in ads, landing pages, email, push and dashboards.
