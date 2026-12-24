@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you reference this tool, please cite it as below."
+title: "Competitor Ad Copy Gap Analysis"
+abstract: "A Claude Code skill that compares Meta and TikTok ad copy with competitors and ranks hook and objection gaps."
+type: software
+authors:
+  - name: "Sprouts"
+    website: "https://sprouts.fyi"
+version: 2.0.0
+date-released: 2026-12-16
+license: MIT
+url: "https://sprouts.fyi/competitor-ad-copy-gap-analysis"
+repository-code: "https://github.com/sproutsfyi/competitor-ad-copy-gap-analysis"
+keywords:
+  - competitor analysis
+  - ad copy
+  - creative strategy
+  - Meta ads
+  - TikTok ads
+  - Claude skill

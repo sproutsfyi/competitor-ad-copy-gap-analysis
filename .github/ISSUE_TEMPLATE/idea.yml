@@ -1,0 +1,14 @@
+name: Suggest a hook angle, objection or market
+description: "An angle, objection, language or country the analysis should cover"
+labels: [enhancement]
+body:
+  - type: textarea
+    id: q1
+    attributes:
+      label: "What is missing"
+    validations:
+      required: true
+  - type: textarea
+    id: q2
+    attributes:
+      label: "One example ad line that shows it"
